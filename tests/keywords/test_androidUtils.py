@@ -22,7 +22,7 @@ class AndroidUtilsTests(unittest.TestCase):
     if six.PY2:
         assertRegex = unittest.TestCase.assertRegexpMatches
         assertRaisesRegex = unittest.TestCase.assertRaisesRegexp
-
+ 
     am = None
     au = None
 

@@ -3,7 +3,7 @@ Appium library for RobotFramework
 
 Introduction
 ------------
-
+ 
 AppiumLibrary_ is an appium testing library for `Robot Framework`_. Library can be downloaded from PyPI_.
 
 It uses `Appium <http://appium.io/>`_ to communicate with Android and iOS application

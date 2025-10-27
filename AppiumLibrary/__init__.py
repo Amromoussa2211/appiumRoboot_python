@@ -19,6 +19,7 @@ class AppiumLibrary(
     _AndroidUtilsKeywords,
     _ScreenrecordKeywords
 ):
+    
     """AppiumLibrary is a Mobile App testing library for Robot Framework.
 
     = Locating or specifying elements =
